@@ -1,0 +1,14 @@
+# Datasets (too large for GitHub — store on Hugging Face Hub or similar)
+datasets/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
